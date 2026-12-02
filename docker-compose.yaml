@@ -67,7 +67,7 @@ services:
       retries: 20
 
   zookeeper:
-    image: zookeeper:3.9.7@sha256:1554cb1e26e648ced8ec6f65100be140d4897b515d47720616dbae812a3caf54
+    image: zookeeper:3.10.0@sha256:43d5d54d5298aa5a3cc045395c0018cfe7f889492f7483db6f350f3297ff11b7
     ports:
       - 2181:2181
     # Proves ZooKeeper answers the `srvr` four-letter command. Tool: nc.
