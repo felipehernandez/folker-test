@@ -19,7 +19,7 @@ setup(
         'click==8.5.1',
         'coverage',
         'google==3.0.0',
-        'google-api-python-client==2.204.0',
+        'google-api-python-client==2.204.1',
         'google-auth-httplib2',
         'google-auth-oauthlib',
         'google-cloud-pubsub==2.39.0',
