@@ -15,7 +15,7 @@ setup(
 
     install_requires=[
         'certifi==2023.11.17',
-        'chardet==7.7.0',
+        'chardet==7.8.0',
         'click==8.5.1',
         'coverage',
         'google==3.0.0',
