@@ -52,7 +52,7 @@ services:
       retries: 20
 
   postgres-server:
-    image: postgres:18.7@sha256:eb63372c1e05c755f55fa30cbd07aecc443676fc6c0fa90b9002d01537841e1a
+    image: postgres:18.7@sha256:5bf055c7e002b432aea71501b03b09c53097f68e4456a87529efb48637fae579
     ports:
       - 5432:5432
     environment:
